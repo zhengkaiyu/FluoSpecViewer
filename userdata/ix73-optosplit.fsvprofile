@@ -1,0 +1,1410 @@
+{
+  "format": "fsvprofile",
+  "version": 1,
+  "label": "FluoSpecViewer",
+  "name": "Olympus IX73 with OptoSplit",
+  "savedAt": "2026-10-14",
+  "setups": [
+    {
+      "id": "ix73-pe800fura",
+      "name": "Olympus IX73, pE-800fura, OptoSplit",
+      "notes": "An Olympus IX73 with a CoolLED pE-800fura and a Cairn OptoSplit in front of an ORCA-Flash4.0 V3, from Kai's inventory of 8 October 2026 (IX73_FILTER_CUBE_v2_KYZ.xlsx) and his answers of 8 and 9 October. Kai has two light sources for this stand, a pE-800fura and a plain pE-800, fitted one at a time (9 October: 'I have both plain and fura version'): this rig has the pE-800fura's eight channels, and the rig beside it in this profile the pE-800's. CoolLED supplies the pE-800fura with a BP340/20 and a BP380/20, which go in its filter holder at the 340 and 380 nm channels' positions. The BP340/20 is in the library and not on this bench: put it in a cube's exciter place to use the 340 nm channel. The filter cube turret holds the eleven cubes of the inventory; the stand's own turret holds fewer at a time. The OptoSplit is a second cube turret after the cube's emitter: its dichroic sends the shorter wavelengths to one half of the camera and the longer ones to the other. In the OptoSplit's window the short-wavelength emitter (S) is in the Exciter column and the long-wavelength one (L) in the Emitter column, because a cube turret's three places have those names; both are emission filters here. The light source's channels are lines of their own in the lamp port, each to be ticked and given its power as on the light source itself. Ticked here: 470 and 580 nm, the two the FITC/TxRED cube passes. Tick the channels a cube uses when the turret is turned, and untick the others: the power typed for a line is taken as what arrives at the specimen, whether or not the cube's exciter would pass that channel. The channels' spectra are digitised from CoolLED's pictures, which have no wavelength scale: good to about 5 nm, and the estimate says so. Not from the inventory, and to be set right on the real stand: the power (10 mW a channel at the specimen is an example), the Cy5 cube's dichroic (not identified in the inventory; Chroma's set 49009 pairs these two filters with T660lpxr, which is fitted) and the Indo-1 cube's ('387 possible' in the inventory; Chroma's T387lp is fitted). The U-FUNA cube has no exciter (the inventory says it was removed). The Indo-1 cube's exciter place holds CoolLED's BP380/20 (digitised from CoolLED's manual) for the inventory's '380/20 ex in coolLED': on the real stand that filter is in the light source, not in the cube. The Olympus cubes' curves and E390LP's are idealised from their labels, and the estimate says so. The pixel, 325 nm, is the camera's 6.5 um pixel through the 20x with no other magnification. The lamp lights 665.6 um, all that the camera images (2048 pixels of 325 nm). Added at Kai's request of 14 October 2026: above the specimen, on the side away from the inverted stand's objective, the stand's transmitted light, Evident's 12 V 100 W halogen bulb over the library's 0.55 NA long-working-distance condenser. The bulb's line is unticked, so the estimate is of the fluorescence alone, as before; tick it to add the bulb's light. Its power, 0.001 mW at the specimen, is an example to be set right on the real stand: ticked at that power, with the FITC/TxRED cube and the 20x, a pixel of the long half reads about 2,500 counts of the bulb's light in the 50 ms exposure and a pixel of the short half about 840. Evident publishes no spectrum for the bulb: its curve is the library's computed 3200 K halogen shape, a stand-in, so how its light divides between the two halves is only as good as that, and the estimate says so when the line is ticked. One position of each cube turret and three of the nosepiece (open 1, open 2 and open 3) are empty, for parts from the library or to be left open. Turned into the path, an open cube passes the bulb's light and none of the light source's; an open OptoSplit position sends all the light to the long half; and an open nosepiece position holds no objective, so neither half reads anything.",
+      "modality": "widefield",
+      "stand": "inverted",
+      "objective": "evident-uplxapo20x",
+      "objectiveName": "UPLXAPO20X",
+      "powerReference": "sample",
+      "exposureMs": 50,
+      "pixelSizeNm": 325,
+      "litFieldUm": 665.6,
+      "turrets": [
+        {
+          "id": "cubes",
+          "name": "Filter cube turret",
+          "kind": "cube",
+          "positions": [
+            {
+              "id": "dapi",
+              "name": "U-FUNA (DAPI), exciter removed",
+              "dichroic": "evident-410dm",
+              "dichroicName": "Evident 410DM",
+              "emission": "evident-em-420-460",
+              "emissionName": "Evident emitter 420-460 nm"
+            },
+            {
+              "id": "cfp",
+              "name": "U-FCFP (CFP)",
+              "excitation": "evident-435-20x",
+              "excitationName": "Evident 435/20x",
+              "dichroic": "evident-455dm",
+              "dichroicName": "Evident 455DM",
+              "emission": "evident-485-50m",
+              "emissionName": "Evident 485/50m"
+            },
+            {
+              "id": "fitc",
+              "name": "U-FBWA (FITC)",
+              "excitation": "evident-477-35x",
+              "excitationName": "Evident 477/35x",
+              "dichroic": "evident-505dm",
+              "dichroicName": "Evident 505DM",
+              "emission": "evident-530-40m",
+              "emissionName": "Evident 530/40m"
+            },
+            {
+              "id": "fitclp",
+              "name": "U-FBWA (FITC LP)",
+              "excitation": "evident-477-35x",
+              "excitationName": "Evident 477/35x",
+              "dichroic": "evident-505dm",
+              "dichroicName": "Evident 505DM",
+              "emission": "evident-510lp",
+              "emissionName": "Evident 510LP"
+            },
+            {
+              "id": "yfp",
+              "name": "U-FYFP (YFP)",
+              "excitation": "evident-495-10x",
+              "excitationName": "Evident 495/10x",
+              "dichroic": "olympus-dm515",
+              "dichroicName": "Olympus DM515 (as labelled)",
+              "emission": "evident-537-45m",
+              "emissionName": "Evident 537/45m"
+            },
+            {
+              "id": "txred",
+              "name": "U-FRFP (TxRED)",
+              "excitation": "evident-545-20x",
+              "excitationName": "Evident 545/20x",
+              "dichroic": "evident-565dm",
+              "dichroicName": "Evident 565DM",
+              "emission": "evident-597-55m",
+              "emissionName": "Evident 597/55m"
+            },
+            {
+              "id": "cy5",
+              "name": "U-FF (Cy5), dichroic assumed T660lpxr",
+              "excitation": "et640-30x",
+              "excitationName": "ET640/30x",
+              "dichroic": "t660lpxr",
+              "dichroicName": "T660lpxr",
+              "emission": "et690-50m",
+              "emissionName": "ET690/50m"
+            },
+            {
+              "id": "cy55",
+              "name": "U-FF (Cy5.5)",
+              "excitation": "et650-45x",
+              "excitationName": "ET650/45x",
+              "dichroic": "t685lpxr",
+              "dichroicName": "T685lpxr",
+              "emission": "et720-60m",
+              "emissionName": "ET720/60m"
+            },
+            {
+              "id": "cfpyfp",
+              "name": "U-FF (CFP/YFP)",
+              "excitation": "59017x",
+              "excitationName": "59017x",
+              "dichroic": "69008bs",
+              "dichroicName": "69008bs",
+              "emission": "59017m",
+              "emissionName": "59017m"
+            },
+            {
+              "id": "fitctxred",
+              "name": "U-FF (FITC/TxRED)",
+              "excitation": "59022x",
+              "excitationName": "59022x",
+              "dichroic": "59022bs",
+              "dichroicName": "59022bs",
+              "emission": "59022m",
+              "emissionName": "59022m"
+            },
+            {
+              "id": "indo",
+              "name": "U-FF (Indo-1), dichroic possibly T387lp",
+              "excitation": "coolled-bp380-20",
+              "excitationName": "CoolLED BP380/20",
+              "dichroic": "t387lp",
+              "dichroicName": "T387lp",
+              "emission": "e390lp",
+              "emissionName": "E390LP"
+            },
+            {
+              "id": "slot12",
+              "name": "open"
+            }
+          ],
+          "active": "fitctxred"
+        },
+        {
+          "id": "optosplit",
+          "name": "Cairn OptoSplit",
+          "kind": "cube",
+          "positions": [
+            {
+              "id": "cfpyfp",
+              "name": "CFP/YFP: S ET470/24, L ET535/30",
+              "excitation": "et470-24m",
+              "excitationName": "ET470/24m",
+              "dichroic": "t505lpxr",
+              "dichroicName": "T505lpxr",
+              "emission": "et535-30m",
+              "emissionName": "ET535/30m"
+            },
+            {
+              "id": "fitctxred",
+              "name": "FITC/TxRED: S ET525/50, L ET630/75",
+              "excitation": "et525-50m",
+              "excitationName": "ET525/50m",
+              "dichroic": "t570lpxr",
+              "dichroicName": "T570lpxr",
+              "emission": "et630-75m",
+              "emissionName": "ET630/75m"
+            },
+            {
+              "id": "indo",
+              "name": "Indo-1: S ET405/30, L ET485/25",
+              "excitation": "et405-30m",
+              "excitationName": "ET405/30m",
+              "dichroic": "t470lpxr",
+              "dichroicName": "T470lpxr",
+              "emission": "et485-25m",
+              "emissionName": "ET485/25m"
+            },
+            {
+              "id": "slot4",
+              "name": "open"
+            }
+          ],
+          "active": "fitctxred"
+        },
+        {
+          "id": "nose",
+          "name": "Nosepiece",
+          "kind": "nosepiece",
+          "positions": [
+            {
+              "id": "20x",
+              "name": "UPLXAPO20X",
+              "objective": "evident-uplxapo20x",
+              "objectiveName": "UPLXAPO20X"
+            },
+            {
+              "id": "40x",
+              "name": "UPLXAPO40X",
+              "objective": "evident-uplxapo40x",
+              "objectiveName": "UPLXAPO40X"
+            },
+            {
+              "id": "60x",
+              "name": "UPLXAPO60XO",
+              "objective": "evident-uplxapo60xo",
+              "objectiveName": "UPLXAPO60XO"
+            },
+            {
+              "id": "slot4",
+              "name": "open 1"
+            },
+            {
+              "id": "slot5",
+              "name": "open 2"
+            },
+            {
+              "id": "slot6",
+              "name": "open 3"
+            }
+          ],
+          "active": "20x"
+        }
+      ],
+      "excitation": [
+        {
+          "id": "led340",
+          "name": "340 nm",
+          "source": "coolled-pe800fura-340",
+          "sourceName": "CoolLED pE-800fura, 340 nm channel",
+          "powerMw": 10,
+          "enabled": false,
+          "path": [
+            {
+              "turret": "cubes",
+              "role": "excitation"
+            },
+            {
+              "turret": "cubes",
+              "role": "dichroic",
+              "arm": "reflect"
+            },
+            {
+              "turret": "nose",
+              "role": "optic"
+            }
+          ]
+        },
+        {
+          "id": "led380",
+          "name": "380 nm",
+          "source": "coolled-pe800fura-380",
+          "sourceName": "CoolLED pE-800fura, 380 nm channel",
+          "powerMw": 10,
+          "enabled": false,
+          "path": [
+            {
+              "turret": "cubes",
+              "role": "excitation"
+            },
+            {
+              "turret": "cubes",
+              "role": "dichroic",
+              "arm": "reflect"
+            },
+            {
+              "turret": "nose",
+              "role": "optic"
+            }
+          ]
+        },
+        {
+          "id": "led435",
+          "name": "435 nm",
+          "source": "coolled-pe800fura-435",
+          "sourceName": "CoolLED pE-800fura, 435 nm channel",
+          "powerMw": 10,
+          "enabled": false,
+          "path": [
+            {
+              "turret": "cubes",
+              "role": "excitation"
+            },
+            {
+              "turret": "cubes",
+              "role": "dichroic",
+              "arm": "reflect"
+            },
+            {
+              "turret": "nose",
+              "role": "optic"
+            }
+          ]
+        },
+        {
+          "id": "led470",
+          "name": "470 nm",
+          "source": "coolled-pe800fura-470",
+          "sourceName": "CoolLED pE-800fura, 470 nm channel",
+          "powerMw": 10,
+          "path": [
+            {
+              "turret": "cubes",
+              "role": "excitation"
+            },
+            {
+              "turret": "cubes",
+              "role": "dichroic",
+              "arm": "reflect"
+            },
+            {
+              "turret": "nose",
+              "role": "optic"
+            }
+          ]
+        },
+        {
+          "id": "led500",
+          "name": "500 nm",
+          "source": "coolled-pe800fura-500",
+          "sourceName": "CoolLED pE-800fura, 500 nm channel",
+          "powerMw": 10,
+          "enabled": false,
+          "path": [
+            {
+              "turret": "cubes",
+              "role": "excitation"
+            },
+            {
+              "turret": "cubes",
+              "role": "dichroic",
+              "arm": "reflect"
+            },
+            {
+              "turret": "nose",
+              "role": "optic"
+            }
+          ]
+        },
+        {
+          "id": "led550",
+          "name": "550 nm",
+          "source": "coolled-pe800fura-550",
+          "sourceName": "CoolLED pE-800fura, 550 nm channel",
+          "powerMw": 10,
+          "enabled": false,
+          "path": [
+            {
+              "turret": "cubes",
+              "role": "excitation"
+            },
+            {
+              "turret": "cubes",
+              "role": "dichroic",
+              "arm": "reflect"
+            },
+            {
+              "turret": "nose",
+              "role": "optic"
+            }
+          ]
+        },
+        {
+          "id": "led580",
+          "name": "580 nm",
+          "source": "coolled-pe800fura-580",
+          "sourceName": "CoolLED pE-800fura, 580 nm channel",
+          "powerMw": 10,
+          "path": [
+            {
+              "turret": "cubes",
+              "role": "excitation"
+            },
+            {
+              "turret": "cubes",
+              "role": "dichroic",
+              "arm": "reflect"
+            },
+            {
+              "turret": "nose",
+              "role": "optic"
+            }
+          ]
+        },
+        {
+          "id": "led635",
+          "name": "635 nm",
+          "source": "coolled-pe800fura-635",
+          "sourceName": "CoolLED pE-800fura, 635 nm channel",
+          "powerMw": 10,
+          "enabled": false,
+          "path": [
+            {
+              "turret": "cubes",
+              "role": "excitation"
+            },
+            {
+              "turret": "cubes",
+              "role": "dichroic",
+              "arm": "reflect"
+            },
+            {
+              "turret": "nose",
+              "role": "optic"
+            }
+          ]
+        },
+        {
+          "id": "line9",
+          "name": "Evident 12 V 100 W halogen bulb (IX/BX lamphouses), transmitted light",
+          "source": "evident-halogen-100w",
+          "sourceName": "Evident 12 V 100 W halogen bulb (IX/BX lamphouses), transmitted light",
+          "powerMw": 0.001,
+          "enabled": false,
+          "path": [
+            {
+              "objective": "cond-055",
+              "objectiveName": "0.55 NA long-WD condenser"
+            }
+          ]
+        }
+      ],
+      "trunk": [],
+      "channels": [
+        {
+          "id": "long",
+          "name": "OptoSplit long (L)",
+          "branch": "led580",
+          "detector": "orca-flash4-v3",
+          "detectorName": "ORCA-Flash4.0 V3",
+          "path": [
+            {
+              "turret": "nose",
+              "role": "optic"
+            },
+            {
+              "turret": "cubes",
+              "role": "dichroic"
+            },
+            {
+              "turret": "cubes",
+              "role": "emission"
+            },
+            {
+              "turret": "optosplit",
+              "role": "dichroic"
+            },
+            {
+              "turret": "optosplit",
+              "role": "emission"
+            }
+          ]
+        },
+        {
+          "id": "short",
+          "name": "OptoSplit short (S)",
+          "branch": "led470",
+          "detector": "orca-flash4-v3",
+          "detectorName": "ORCA-Flash4.0 V3",
+          "path": [
+            {
+              "turret": "nose",
+              "role": "optic"
+            },
+            {
+              "turret": "cubes",
+              "role": "dichroic"
+            },
+            {
+              "turret": "cubes",
+              "role": "emission"
+            },
+            {
+              "turret": "optosplit",
+              "role": "dichroic",
+              "arm": "reflect"
+            },
+            {
+              "turret": "optosplit",
+              "role": "excitation"
+            }
+          ]
+        }
+      ],
+      "bench": {
+        "sample": [
+          0,
+          0
+        ],
+        "items": [
+          {
+            "turret": "nose",
+            "role": "optic",
+            "at": [
+              0,
+              1
+            ],
+            "facing": "up"
+          },
+          {
+            "turret": "cubes",
+            "role": "dichroic",
+            "at": [
+              0,
+              2
+            ],
+            "tilt": "/"
+          },
+          {
+            "turret": "cubes",
+            "role": "excitation",
+            "at": [
+              -1,
+              2
+            ],
+            "facing": "right"
+          },
+          {
+            "turret": "cubes",
+            "role": "emission",
+            "at": [
+              0,
+              3
+            ],
+            "facing": "down"
+          },
+          {
+            "source": "coolled-pe800fura-340",
+            "sourceName": "CoolLED pE-800fura, 340 nm channel",
+            "at": [
+              -2,
+              2
+            ],
+            "facing": "right",
+            "id": "led340",
+            "name": "340 nm",
+            "powerMw": 10,
+            "enabled": false
+          },
+          {
+            "source": "coolled-pe800fura-380",
+            "sourceName": "CoolLED pE-800fura, 380 nm channel",
+            "at": [
+              -2,
+              2
+            ],
+            "facing": "right",
+            "id": "led380",
+            "name": "380 nm",
+            "powerMw": 10,
+            "enabled": false
+          },
+          {
+            "source": "coolled-pe800fura-435",
+            "sourceName": "CoolLED pE-800fura, 435 nm channel",
+            "at": [
+              -2,
+              2
+            ],
+            "facing": "right",
+            "id": "led435",
+            "name": "435 nm",
+            "powerMw": 10,
+            "enabled": false
+          },
+          {
+            "source": "coolled-pe800fura-470",
+            "sourceName": "CoolLED pE-800fura, 470 nm channel",
+            "at": [
+              -2,
+              2
+            ],
+            "facing": "right",
+            "id": "led470",
+            "name": "470 nm",
+            "powerMw": 10
+          },
+          {
+            "source": "coolled-pe800fura-500",
+            "sourceName": "CoolLED pE-800fura, 500 nm channel",
+            "at": [
+              -2,
+              2
+            ],
+            "facing": "right",
+            "id": "led500",
+            "name": "500 nm",
+            "powerMw": 10,
+            "enabled": false
+          },
+          {
+            "source": "coolled-pe800fura-550",
+            "sourceName": "CoolLED pE-800fura, 550 nm channel",
+            "at": [
+              -2,
+              2
+            ],
+            "facing": "right",
+            "id": "led550",
+            "name": "550 nm",
+            "powerMw": 10,
+            "enabled": false
+          },
+          {
+            "source": "coolled-pe800fura-580",
+            "sourceName": "CoolLED pE-800fura, 580 nm channel",
+            "at": [
+              -2,
+              2
+            ],
+            "facing": "right",
+            "id": "led580",
+            "name": "580 nm",
+            "powerMw": 10
+          },
+          {
+            "source": "coolled-pe800fura-635",
+            "sourceName": "CoolLED pE-800fura, 635 nm channel",
+            "at": [
+              -2,
+              2
+            ],
+            "facing": "right",
+            "id": "led635",
+            "name": "635 nm",
+            "powerMw": 10,
+            "enabled": false
+          },
+          {
+            "turret": "optosplit",
+            "role": "dichroic",
+            "at": [
+              0,
+              4
+            ],
+            "tilt": "\\"
+          },
+          {
+            "turret": "optosplit",
+            "role": "emission",
+            "at": [
+              0,
+              5
+            ],
+            "facing": "down"
+          },
+          {
+            "turret": "optosplit",
+            "role": "excitation",
+            "at": [
+              1,
+              4
+            ],
+            "facing": "right"
+          },
+          {
+            "detector": "orca-flash4-v3",
+            "detectorName": "ORCA-Flash4.0 V3",
+            "at": [
+              0,
+              6
+            ],
+            "facing": "up",
+            "id": "long",
+            "name": "OptoSplit long (L)",
+            "branch": "led580"
+          },
+          {
+            "detector": "orca-flash4-v3",
+            "detectorName": "ORCA-Flash4.0 V3",
+            "at": [
+              2,
+              4
+            ],
+            "facing": "left",
+            "id": "short",
+            "name": "OptoSplit short (S)",
+            "branch": "led470"
+          },
+          {
+            "objective": "cond-055",
+            "objectiveName": "0.55 NA long-WD condenser",
+            "at": [
+              0,
+              -1
+            ],
+            "facing": "down"
+          },
+          {
+            "source": "evident-halogen-100w",
+            "sourceName": "Evident 12 V 100 W halogen bulb (IX/BX lamphouses), transmitted light",
+            "at": [
+              0,
+              -2
+            ],
+            "facing": "down",
+            "id": "line9",
+            "name": "Evident 12 V 100 W halogen bulb (IX/BX lamphouses), transmitted light",
+            "powerMw": 0.001,
+            "enabled": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "ix73-pe800",
+      "name": "Olympus IX73, pE-800, OptoSplit",
+      "notes": "An Olympus IX73 with a CoolLED pE-800 and a Cairn OptoSplit in front of an ORCA-Flash4.0 V3, from Kai's inventory of 8 October 2026 (IX73_FILTER_CUBE_v2_KYZ.xlsx) and his answers of 8 and 9 October. Kai has two light sources for this stand, a pE-800fura and a plain pE-800, fitted one at a time (9 October: 'I have both plain and fura version'): this rig has the pE-800's eight channels, and the rig beside it in this profile the pE-800fura's. The UV channel here is the 365 nm one, the 'SB' variant (Kai, asked which: 'i think 365 and 380 filters'); the 'MB' variant has a 400 nm LED in its place, which is in the library too. The pE-800 has no 380 nm channel: with the Indo-1 cube, tick the 365 nm channel, of which 24.7 % passes the BP380/20 as the two curves were read. The filter cube turret holds the eleven cubes of the inventory; the stand's own turret holds fewer at a time. The OptoSplit is a second cube turret after the cube's emitter: its dichroic sends the shorter wavelengths to one half of the camera and the longer ones to the other. In the OptoSplit's window the short-wavelength emitter (S) is in the Exciter column and the long-wavelength one (L) in the Emitter column, because a cube turret's three places have those names; both are emission filters here. The light source's channels are lines of their own in the lamp port, each to be ticked and given its power as on the light source itself. Ticked here: 470 and 580 nm, the two the FITC/TxRED cube passes. Tick the channels a cube uses when the turret is turned, and untick the others: the power typed for a line is taken as what arrives at the specimen, whether or not the cube's exciter would pass that channel. The channels' spectra are digitised from CoolLED's pictures, which have no wavelength scale: good to about 5 nm, and the estimate says so. Not from the inventory, and to be set right on the real stand: the power (10 mW a channel at the specimen is an example), the Cy5 cube's dichroic (not identified in the inventory; Chroma's set 49009 pairs these two filters with T660lpxr, which is fitted) and the Indo-1 cube's ('387 possible' in the inventory; Chroma's T387lp is fitted). The U-FUNA cube has no exciter (the inventory says it was removed). The Indo-1 cube's exciter place holds CoolLED's BP380/20 (digitised from CoolLED's manual) for the inventory's '380/20 ex in coolLED': on the real stand that filter is in the light source, not in the cube. The Olympus cubes' curves and E390LP's are idealised from their labels, and the estimate says so. The pixel, 325 nm, is the camera's 6.5 um pixel through the 20x with no other magnification. The lamp lights 665.6 um, all that the camera images (2048 pixels of 325 nm). Added at Kai's request of 14 October 2026: above the specimen, on the side away from the inverted stand's objective, the stand's transmitted light, Evident's 12 V 100 W halogen bulb over the library's 0.55 NA long-working-distance condenser. The bulb's line is unticked, so the estimate is of the fluorescence alone, as before; tick it to add the bulb's light. Its power, 0.001 mW at the specimen, is an example to be set right on the real stand: ticked at that power, with the FITC/TxRED cube and the 20x, a pixel of the long half reads about 2,500 counts of the bulb's light in the 50 ms exposure and a pixel of the short half about 840. Evident publishes no spectrum for the bulb: its curve is the library's computed 3200 K halogen shape, a stand-in, so how its light divides between the two halves is only as good as that, and the estimate says so when the line is ticked. One position of each cube turret and three of the nosepiece (open 1, open 2 and open 3) are empty, for parts from the library or to be left open. Turned into the path, an open cube passes the bulb's light and none of the light source's; an open OptoSplit position sends all the light to the long half; and an open nosepiece position holds no objective, so neither half reads anything.",
+      "modality": "widefield",
+      "stand": "inverted",
+      "objective": "evident-uplxapo20x",
+      "objectiveName": "UPLXAPO20X",
+      "powerReference": "sample",
+      "exposureMs": 50,
+      "pixelSizeNm": 325,
+      "litFieldUm": 665.6,
+      "turrets": [
+        {
+          "id": "cubes",
+          "name": "Filter cube turret",
+          "kind": "cube",
+          "positions": [
+            {
+              "id": "dapi",
+              "name": "U-FUNA (DAPI), exciter removed",
+              "dichroic": "evident-410dm",
+              "dichroicName": "Evident 410DM",
+              "emission": "evident-em-420-460",
+              "emissionName": "Evident emitter 420-460 nm"
+            },
+            {
+              "id": "cfp",
+              "name": "U-FCFP (CFP)",
+              "excitation": "evident-435-20x",
+              "excitationName": "Evident 435/20x",
+              "dichroic": "evident-455dm",
+              "dichroicName": "Evident 455DM",
+              "emission": "evident-485-50m",
+              "emissionName": "Evident 485/50m"
+            },
+            {
+              "id": "fitc",
+              "name": "U-FBWA (FITC)",
+              "excitation": "evident-477-35x",
+              "excitationName": "Evident 477/35x",
+              "dichroic": "evident-505dm",
+              "dichroicName": "Evident 505DM",
+              "emission": "evident-530-40m",
+              "emissionName": "Evident 530/40m"
+            },
+            {
+              "id": "fitclp",
+              "name": "U-FBWA (FITC LP)",
+              "excitation": "evident-477-35x",
+              "excitationName": "Evident 477/35x",
+              "dichroic": "evident-505dm",
+              "dichroicName": "Evident 505DM",
+              "emission": "evident-510lp",
+              "emissionName": "Evident 510LP"
+            },
+            {
+              "id": "yfp",
+              "name": "U-FYFP (YFP)",
+              "excitation": "evident-495-10x",
+              "excitationName": "Evident 495/10x",
+              "dichroic": "olympus-dm515",
+              "dichroicName": "Olympus DM515 (as labelled)",
+              "emission": "evident-537-45m",
+              "emissionName": "Evident 537/45m"
+            },
+            {
+              "id": "txred",
+              "name": "U-FRFP (TxRED)",
+              "excitation": "evident-545-20x",
+              "excitationName": "Evident 545/20x",
+              "dichroic": "evident-565dm",
+              "dichroicName": "Evident 565DM",
+              "emission": "evident-597-55m",
+              "emissionName": "Evident 597/55m"
+            },
+            {
+              "id": "cy5",
+              "name": "U-FF (Cy5), dichroic assumed T660lpxr",
+              "excitation": "et640-30x",
+              "excitationName": "ET640/30x",
+              "dichroic": "t660lpxr",
+              "dichroicName": "T660lpxr",
+              "emission": "et690-50m",
+              "emissionName": "ET690/50m"
+            },
+            {
+              "id": "cy55",
+              "name": "U-FF (Cy5.5)",
+              "excitation": "et650-45x",
+              "excitationName": "ET650/45x",
+              "dichroic": "t685lpxr",
+              "dichroicName": "T685lpxr",
+              "emission": "et720-60m",
+              "emissionName": "ET720/60m"
+            },
+            {
+              "id": "cfpyfp",
+              "name": "U-FF (CFP/YFP)",
+              "excitation": "59017x",
+              "excitationName": "59017x",
+              "dichroic": "69008bs",
+              "dichroicName": "69008bs",
+              "emission": "59017m",
+              "emissionName": "59017m"
+            },
+            {
+              "id": "fitctxred",
+              "name": "U-FF (FITC/TxRED)",
+              "excitation": "59022x",
+              "excitationName": "59022x",
+              "dichroic": "59022bs",
+              "dichroicName": "59022bs",
+              "emission": "59022m",
+              "emissionName": "59022m"
+            },
+            {
+              "id": "indo",
+              "name": "U-FF (Indo-1), dichroic possibly T387lp",
+              "excitation": "coolled-bp380-20",
+              "excitationName": "CoolLED BP380/20",
+              "dichroic": "t387lp",
+              "dichroicName": "T387lp",
+              "emission": "e390lp",
+              "emissionName": "E390LP"
+            },
+            {
+              "id": "slot12",
+              "name": "open"
+            }
+          ],
+          "active": "fitctxred"
+        },
+        {
+          "id": "optosplit",
+          "name": "Cairn OptoSplit",
+          "kind": "cube",
+          "positions": [
+            {
+              "id": "cfpyfp",
+              "name": "CFP/YFP: S ET470/24, L ET535/30",
+              "excitation": "et470-24m",
+              "excitationName": "ET470/24m",
+              "dichroic": "t505lpxr",
+              "dichroicName": "T505lpxr",
+              "emission": "et535-30m",
+              "emissionName": "ET535/30m"
+            },
+            {
+              "id": "fitctxred",
+              "name": "FITC/TxRED: S ET525/50, L ET630/75",
+              "excitation": "et525-50m",
+              "excitationName": "ET525/50m",
+              "dichroic": "t570lpxr",
+              "dichroicName": "T570lpxr",
+              "emission": "et630-75m",
+              "emissionName": "ET630/75m"
+            },
+            {
+              "id": "indo",
+              "name": "Indo-1: S ET405/30, L ET485/25",
+              "excitation": "et405-30m",
+              "excitationName": "ET405/30m",
+              "dichroic": "t470lpxr",
+              "dichroicName": "T470lpxr",
+              "emission": "et485-25m",
+              "emissionName": "ET485/25m"
+            },
+            {
+              "id": "slot4",
+              "name": "open"
+            }
+          ],
+          "active": "fitctxred"
+        },
+        {
+          "id": "nose",
+          "name": "Nosepiece",
+          "kind": "nosepiece",
+          "positions": [
+            {
+              "id": "20x",
+              "name": "UPLXAPO20X",
+              "objective": "evident-uplxapo20x",
+              "objectiveName": "UPLXAPO20X"
+            },
+            {
+              "id": "40x",
+              "name": "UPLXAPO40X",
+              "objective": "evident-uplxapo40x",
+              "objectiveName": "UPLXAPO40X"
+            },
+            {
+              "id": "60x",
+              "name": "UPLXAPO60XO",
+              "objective": "evident-uplxapo60xo",
+              "objectiveName": "UPLXAPO60XO"
+            },
+            {
+              "id": "slot4",
+              "name": "open 1"
+            },
+            {
+              "id": "slot5",
+              "name": "open 2"
+            },
+            {
+              "id": "slot6",
+              "name": "open 3"
+            }
+          ],
+          "active": "20x"
+        }
+      ],
+      "excitation": [
+        {
+          "id": "led365",
+          "name": "365 nm",
+          "source": "coolled-pe800-365",
+          "sourceName": "CoolLED pE-800, 365 nm channel",
+          "powerMw": 10,
+          "enabled": false,
+          "path": [
+            {
+              "turret": "cubes",
+              "role": "excitation"
+            },
+            {
+              "turret": "cubes",
+              "role": "dichroic",
+              "arm": "reflect"
+            },
+            {
+              "turret": "nose",
+              "role": "optic"
+            }
+          ]
+        },
+        {
+          "id": "led435",
+          "name": "435 nm",
+          "source": "coolled-pe800-435",
+          "sourceName": "CoolLED pE-800, 435 nm channel",
+          "powerMw": 10,
+          "enabled": false,
+          "path": [
+            {
+              "turret": "cubes",
+              "role": "excitation"
+            },
+            {
+              "turret": "cubes",
+              "role": "dichroic",
+              "arm": "reflect"
+            },
+            {
+              "turret": "nose",
+              "role": "optic"
+            }
+          ]
+        },
+        {
+          "id": "led470",
+          "name": "470 nm",
+          "source": "coolled-pe800-470",
+          "sourceName": "CoolLED pE-800, 470 nm channel",
+          "powerMw": 10,
+          "path": [
+            {
+              "turret": "cubes",
+              "role": "excitation"
+            },
+            {
+              "turret": "cubes",
+              "role": "dichroic",
+              "arm": "reflect"
+            },
+            {
+              "turret": "nose",
+              "role": "optic"
+            }
+          ]
+        },
+        {
+          "id": "led500",
+          "name": "500 nm",
+          "source": "coolled-pe800-500",
+          "sourceName": "CoolLED pE-800, 500 nm channel",
+          "powerMw": 10,
+          "enabled": false,
+          "path": [
+            {
+              "turret": "cubes",
+              "role": "excitation"
+            },
+            {
+              "turret": "cubes",
+              "role": "dichroic",
+              "arm": "reflect"
+            },
+            {
+              "turret": "nose",
+              "role": "optic"
+            }
+          ]
+        },
+        {
+          "id": "led550",
+          "name": "550 nm",
+          "source": "coolled-pe800-550",
+          "sourceName": "CoolLED pE-800, 550 nm channel",
+          "powerMw": 10,
+          "enabled": false,
+          "path": [
+            {
+              "turret": "cubes",
+              "role": "excitation"
+            },
+            {
+              "turret": "cubes",
+              "role": "dichroic",
+              "arm": "reflect"
+            },
+            {
+              "turret": "nose",
+              "role": "optic"
+            }
+          ]
+        },
+        {
+          "id": "led580",
+          "name": "580 nm",
+          "source": "coolled-pe800-580",
+          "sourceName": "CoolLED pE-800, 580 nm channel",
+          "powerMw": 10,
+          "path": [
+            {
+              "turret": "cubes",
+              "role": "excitation"
+            },
+            {
+              "turret": "cubes",
+              "role": "dichroic",
+              "arm": "reflect"
+            },
+            {
+              "turret": "nose",
+              "role": "optic"
+            }
+          ]
+        },
+        {
+          "id": "led635",
+          "name": "635 nm",
+          "source": "coolled-pe800-635",
+          "sourceName": "CoolLED pE-800, 635 nm channel",
+          "powerMw": 10,
+          "enabled": false,
+          "path": [
+            {
+              "turret": "cubes",
+              "role": "excitation"
+            },
+            {
+              "turret": "cubes",
+              "role": "dichroic",
+              "arm": "reflect"
+            },
+            {
+              "turret": "nose",
+              "role": "optic"
+            }
+          ]
+        },
+        {
+          "id": "led740",
+          "name": "740 nm",
+          "source": "coolled-pe800-740",
+          "sourceName": "CoolLED pE-800, 740 nm channel",
+          "powerMw": 10,
+          "enabled": false,
+          "path": [
+            {
+              "turret": "cubes",
+              "role": "excitation"
+            },
+            {
+              "turret": "cubes",
+              "role": "dichroic",
+              "arm": "reflect"
+            },
+            {
+              "turret": "nose",
+              "role": "optic"
+            }
+          ]
+        },
+        {
+          "id": "line9",
+          "name": "Evident 12 V 100 W halogen bulb (IX/BX lamphouses), transmitted light",
+          "source": "evident-halogen-100w",
+          "sourceName": "Evident 12 V 100 W halogen bulb (IX/BX lamphouses), transmitted light",
+          "powerMw": 0.001,
+          "enabled": false,
+          "path": [
+            {
+              "objective": "cond-055",
+              "objectiveName": "0.55 NA long-WD condenser"
+            }
+          ]
+        }
+      ],
+      "trunk": [],
+      "channels": [
+        {
+          "id": "long",
+          "name": "OptoSplit long (L)",
+          "branch": "led580",
+          "detector": "orca-flash4-v3",
+          "detectorName": "ORCA-Flash4.0 V3",
+          "path": [
+            {
+              "turret": "nose",
+              "role": "optic"
+            },
+            {
+              "turret": "cubes",
+              "role": "dichroic"
+            },
+            {
+              "turret": "cubes",
+              "role": "emission"
+            },
+            {
+              "turret": "optosplit",
+              "role": "dichroic"
+            },
+            {
+              "turret": "optosplit",
+              "role": "emission"
+            }
+          ]
+        },
+        {
+          "id": "short",
+          "name": "OptoSplit short (S)",
+          "branch": "led470",
+          "detector": "orca-flash4-v3",
+          "detectorName": "ORCA-Flash4.0 V3",
+          "path": [
+            {
+              "turret": "nose",
+              "role": "optic"
+            },
+            {
+              "turret": "cubes",
+              "role": "dichroic"
+            },
+            {
+              "turret": "cubes",
+              "role": "emission"
+            },
+            {
+              "turret": "optosplit",
+              "role": "dichroic",
+              "arm": "reflect"
+            },
+            {
+              "turret": "optosplit",
+              "role": "excitation"
+            }
+          ]
+        }
+      ],
+      "bench": {
+        "sample": [
+          0,
+          0
+        ],
+        "items": [
+          {
+            "turret": "nose",
+            "role": "optic",
+            "at": [
+              0,
+              1
+            ],
+            "facing": "up"
+          },
+          {
+            "turret": "cubes",
+            "role": "dichroic",
+            "at": [
+              0,
+              2
+            ],
+            "tilt": "/"
+          },
+          {
+            "turret": "cubes",
+            "role": "excitation",
+            "at": [
+              -1,
+              2
+            ],
+            "facing": "right"
+          },
+          {
+            "turret": "cubes",
+            "role": "emission",
+            "at": [
+              0,
+              3
+            ],
+            "facing": "down"
+          },
+          {
+            "source": "coolled-pe800-365",
+            "sourceName": "CoolLED pE-800, 365 nm channel",
+            "at": [
+              -2,
+              2
+            ],
+            "facing": "right",
+            "id": "led365",
+            "name": "365 nm",
+            "powerMw": 10,
+            "enabled": false
+          },
+          {
+            "source": "coolled-pe800-435",
+            "sourceName": "CoolLED pE-800, 435 nm channel",
+            "at": [
+              -2,
+              2
+            ],
+            "facing": "right",
+            "id": "led435",
+            "name": "435 nm",
+            "powerMw": 10,
+            "enabled": false
+          },
+          {
+            "source": "coolled-pe800-470",
+            "sourceName": "CoolLED pE-800, 470 nm channel",
+            "at": [
+              -2,
+              2
+            ],
+            "facing": "right",
+            "id": "led470",
+            "name": "470 nm",
+            "powerMw": 10
+          },
+          {
+            "source": "coolled-pe800-500",
+            "sourceName": "CoolLED pE-800, 500 nm channel",
+            "at": [
+              -2,
+              2
+            ],
+            "facing": "right",
+            "id": "led500",
+            "name": "500 nm",
+            "powerMw": 10,
+            "enabled": false
+          },
+          {
+            "source": "coolled-pe800-550",
+            "sourceName": "CoolLED pE-800, 550 nm channel",
+            "at": [
+              -2,
+              2
+            ],
+            "facing": "right",
+            "id": "led550",
+            "name": "550 nm",
+            "powerMw": 10,
+            "enabled": false
+          },
+          {
+            "source": "coolled-pe800-580",
+            "sourceName": "CoolLED pE-800, 580 nm channel",
+            "at": [
+              -2,
+              2
+            ],
+            "facing": "right",
+            "id": "led580",
+            "name": "580 nm",
+            "powerMw": 10
+          },
+          {
+            "source": "coolled-pe800-635",
+            "sourceName": "CoolLED pE-800, 635 nm channel",
+            "at": [
+              -2,
+              2
+            ],
+            "facing": "right",
+            "id": "led635",
+            "name": "635 nm",
+            "powerMw": 10,
+            "enabled": false
+          },
+          {
+            "source": "coolled-pe800-740",
+            "sourceName": "CoolLED pE-800, 740 nm channel",
+            "at": [
+              -2,
+              2
+            ],
+            "facing": "right",
+            "id": "led740",
+            "name": "740 nm",
+            "powerMw": 10,
+            "enabled": false
+          },
+          {
+            "turret": "optosplit",
+            "role": "dichroic",
+            "at": [
+              0,
+              4
+            ],
+            "tilt": "\\"
+          },
+          {
+            "turret": "optosplit",
+            "role": "emission",
+            "at": [
+              0,
+              5
+            ],
+            "facing": "down"
+          },
+          {
+            "turret": "optosplit",
+            "role": "excitation",
+            "at": [
+              1,
+              4
+            ],
+            "facing": "right"
+          },
+          {
+            "detector": "orca-flash4-v3",
+            "detectorName": "ORCA-Flash4.0 V3",
+            "at": [
+              0,
+              6
+            ],
+            "facing": "up",
+            "id": "long",
+            "name": "OptoSplit long (L)",
+            "branch": "led580"
+          },
+          {
+            "detector": "orca-flash4-v3",
+            "detectorName": "ORCA-Flash4.0 V3",
+            "at": [
+              2,
+              4
+            ],
+            "facing": "left",
+            "id": "short",
+            "name": "OptoSplit short (S)",
+            "branch": "led470"
+          },
+          {
+            "objective": "cond-055",
+            "objectiveName": "0.55 NA long-WD condenser",
+            "at": [
+              0,
+              -1
+            ],
+            "facing": "down"
+          },
+          {
+            "source": "evident-halogen-100w",
+            "sourceName": "Evident 12 V 100 W halogen bulb (IX/BX lamphouses), transmitted light",
+            "at": [
+              0,
+              -2
+            ],
+            "facing": "down",
+            "id": "line9",
+            "name": "Evident 12 V 100 W halogen bulb (IX/BX lamphouses), transmitted light",
+            "powerMw": 0.001,
+            "enabled": false
+          }
+        ]
+      }
+    }
+  ],
+  "sample": {
+    "dyes": [
+      {
+        "fluorophore": "egfp",
+        "concentrationUM": 10
+      },
+      {
+        "fluorophore": "mcherry",
+        "concentrationUM": 10
+      }
+    ],
+    "snrTarget": 10
+  }
+}

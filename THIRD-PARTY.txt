@@ -1,0 +1,62 @@
+FluoSpecViewer: what is in this folder that is not FluoSpecViewer's own
+=======================================================================
+
+FluoSpecViewer itself (FluoSpecViewer.exe and fsvpack.exe) is copyright (C)
+2026 Kaiyu Zheng. It is free software under the GNU General Public License,
+version 3 or, at your option, any later version. LICENSE.txt in this folder
+is that license. It comes with no warranty. Ask the author for the source
+code: the address is on the first page of USER-GUIDE.pdf and in Help ->
+About FluoSpecViewer.
+
+The rest of the folder is other people's work, put beside the program so
+that it runs on a PC with nothing installed. None of it is changed.
+
+
+The Qt libraries
+----------------
+
+Qt6Core.dll, Qt6Gui.dll, Qt6Widgets.dll, Qt6Network.dll, Qt6Svg.dll and the
+plugins in the folders generic, iconengines, imageformats,
+networkinformation, platforms, styles and tls are the Qt libraries, the
+work of The Qt Company Ltd and other contributors. Which version of Qt they
+are is in Help -> About FluoSpecViewer and under "Build information" on the
+first page of USER-GUIDE.pdf.
+
+They are used under the GNU Lesser General Public License, version 3:
+LGPL-3.0.txt in this folder, which is read together with the GNU General
+Public License in LICENSE.txt. Under it you may use a build of Qt of your own
+in place of these files: the program loads them from this folder when it
+starts. Qt's source code is published by the Qt Project at
+https://download.qt.io/ and https://code.qt.io/.
+
+Qt6Network.dll and the plugins that go with it are here because Qt's own
+deployment tool puts them here. FluoSpecViewer opens no network connection.
+
+
+Put here by Qt's deployment tool
+--------------------------------
+
+opengl32sw.dll is the Mesa 3D software renderer, as distributed with Qt, for
+a PC whose graphics driver Qt cannot use. d3dcompiler_47.dll, dxcompiler.dll
+and dxil.dll are Microsoft's Direct3D shader compilers. Each is under its own
+maker's terms.
+
+
+The Microsoft Visual C++ runtime
+--------------------------------
+
+concrt140.dll, msvcp140.dll, msvcp140_1.dll, msvcp140_2.dll,
+msvcp140_atomic_wait.dll, msvcp140_codecvt_ids.dll, vccorlib140.dll,
+vcruntime140.dll, vcruntime140_1.dll and vcruntime140_threads.dll are
+Microsoft's Visual C++ runtime libraries, copied from the Visual Studio the
+program was built with.
+
+
+The library's data
+------------------
+
+fluospec.fsvpack holds spectra and figures collected from the makers of the
+parts and from the publications and databases named for each of them: in the
+program, select a part and read "where from" in Component details. They
+remain their owners'. The license in LICENSE.txt is for the program, not for
+them.
