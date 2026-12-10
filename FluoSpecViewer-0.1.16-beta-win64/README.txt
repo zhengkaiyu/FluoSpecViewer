@@ -31,7 +31,7 @@ license.
 
 Author and license
 ------------------
-Kaiyu Zheng, k.zheng@ucl.ac.uk. Copyright (C) 2026 Kaiyu Zheng.
+Kaiyu Zheng, kaiyuzheng@gmail.com. Copyright (C) 2026 Kaiyu Zheng.
 
 FluoSpecViewer is free software under the GNU General Public License,
 version 3 or (at your option) any later version, and comes with no warranty:
