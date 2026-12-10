@@ -9,7 +9,7 @@ part; nothing is a recommendation.
 Running it
 ----------
 Unzip the zip at the top of a drive, so that it makes a folder of its own
-there (for example C:\FluoSpecViewer-0.1.14-beta-win64), and double-click
+there (for example C:\FluoSpecViewer-0.1.16-beta-win64), and double-click
 FluoSpecViewer.exe in that folder. A USB stick works too. Nothing is installed
 and nothing is written outside this folder. Keep the folder together: the exe
 needs the DLLs, the "platforms" folder and fluospec.fsvpack beside it.
@@ -38,6 +38,49 @@ version 3 or (at your option) any later version, and comes with no warranty:
 LICENSE.txt is the license. THIRD-PARTY.txt says what else is in this folder
 (the Qt libraries, under the GNU Lesser General Public License version 3,
 LGPL-3.0.txt; Microsoft's runtime) and whose the library's data are.
+
+New in 0.1.16
+-------------
+- Two-photon pulsed saturation and action cross-sections. Pulsed 2P/3P
+  excitation now models per-pulse two-level excitation plus inter-pulse
+  fluorescence decay, capping emission strictly at one photon per laser pulse
+  (times quantum yield) and separating bare excitation rate k_ex = (eta*sigma2)/QY
+  from action cross-sections during ground-state depletion (using QY = 1 as an
+  explicit upper bound when QY is not on file so partial 2P entries remain
+  estimable).
+- Broadband lamp power calibration, filter ranking, and NIR truncation notes.
+  Broadband lamps calibrated at the source or monitor tap integrate upstream
+  throughput over the lamp spectrum; filter/set ranking supports unpinned
+  broadband lamps and finite-linewidth LEDs; and detection filters whose
+  measured CSV stops short of a 2P/NIR laser wavelength emit an explicit note.
+- Semrock 45-degree dichroics reclassified. Seven 45-degree Semrock beamsplitters
+  (FF699-FDi01-t1/t3 and LPD02-532/633/785/830/1064RU) are now listed under
+  Dichroics rather than Filters (1,243 filters, 389 dichroics).
+- Library auto-discovery, Image window export, and UI polish. Double-clicking
+  FluoSpecViewer.exe automatically loads fluospec.fsvpack beside the exe, the
+  last library opened via File -> Open library..., or a build/checkout library;
+  the Image window adds Copy (Ctrl+C) and Save PNG... buttons with the
+  calibrated micrometre scale bar; and bench objective labels, chart laser/band
+  annotations, Windows 11 field-of-view spinboxes, and empty Component details
+  headers no longer clip or overlap at 1366 x 768.
+- International path/CSV support and leaner zip. Windows profiles, packs, and
+  curve imports handle non-ASCII UTF-8 paths and European semicolon/decimal-comma
+  CSV files cleanly regardless of system locale, and unused software-OpenGL/D3D
+  compiler DLLs are omitted (portable zip reduced from 41 MB to 25 MB).
+
+New in 0.1.15
+-------------
+- Twelve more two-photon dye spectra and four new dyes (269 fluorophores, 51
+  states with a 2P spectrum). Four dyes with digitised action cross-section
+  spectra from Muetze et al. 2012 Fig. 5 join the library (rhodamine 110,
+  sulforhodamine 101 with 1P figures in ethanol from PhotochemCAD, BODIPY TR,
+  and resorufin); Alexa Fluor 350, 488, 568, and 594 carry measured action
+  cross-section spectra digitised from Zipfel's data in Thermo Fisher's
+  Molecular Probes Handbook Note 1.5 Fig. 3; and Calcium Green-1, Calcium
+  Orange, Fluo-3 (Ca2+-bound), and Oregon Green 488 BAPTA carry peak-brightness
+  shapes from Muetze et al. 2012 Fig. 4 scaled to published single-wavelength
+  cross-sections tabulated by Ricard et al. 2018, with explicit notes on their
+  accuracy away from the anchor wavelength.
 
 New in 0.1.14
 -------------
